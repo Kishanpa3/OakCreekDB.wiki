@@ -28,8 +28,8 @@ We’re so glad to have you join the team! This guide is meant to provide team s
 1. `$ bundle exec figaro install`
 2. Replace the contents of the generated `application.yml` with the contents found in the #important thread on Slack.
 3. If you are deploying
-    1. heroku config:set RAILS_MASTER_KEY=<your-master-key>
-    2. figaro heroku:set -e production
+    1. `$ heroku config:set RAILS_MASTER_KEY=<your-master-key>`
+    2. `$ figaro heroku:set -e production`
 
 #### Cucumber Steps:
 1. `$ sudo apt-get update`
@@ -158,7 +158,7 @@ Devise is the gem we are using for all of our authentication needs. One of its f
 1. `$ mailcatcher --http-port 8081 --http-ip $IP --smtp-port 1025 --smtp-ip $IP`
 2. Navigate to https://<your-cloud9-aws-url-here>:8081
 
-You can find your preview url by clicking the Preview button on your aws client, then copying the url in the popup window.
+You can find your preview URL by clicking the Preview button on your AWS client, then copying the URL in the popup window.
 
 ### Killing MailCatcher
 #### Commands to Run
