@@ -186,7 +186,7 @@ You should then see yellow text indicating a SQL command has run and updated the
 
 Your email should be confirmed.
 
-#### ** MailCatcher**
+#### **MailCatcher**
 
 Once you navigate to MailCatcher and have received an email you should see the following:
 
