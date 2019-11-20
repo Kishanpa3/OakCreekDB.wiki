@@ -194,7 +194,7 @@ Once you navigate to MailCatcher and have received an email you should see the f
 
 Clicking the link does nothing. You will have to copy the confirmation token by going to the **Source** tab.
 
-Navigate to https://<your-cloud9-aws-url-here>:8080<copied-confirmation-token-path>
+Navigate to https://\<your-cloud9-aws-url-here>:8080\<copied-confirmation-token-path>
 
 Your email should be confirmed.
 
