@@ -1,0 +1,227 @@
+# Welcome to **Oak Creek DB**
+
+We’re so glad to have you join the team! This guide is meant to provide team specific information to help you get off to a great and productive start. 
+
+[[TOC]]
+
+## **Quick Start**
+### Run the following:
+
+#### Figaro Steps:
+1. `$ bundle exec figaro install`
+2. Replace the contents of the generated application.yml with the contents found in the #important thread on Slack.
+3. If you are deploying
+    1. heroku config:set RAILS_MASTER_KEY=<your-master-key>
+    2. figaro heroku:set -e production
+
+#### Cucumber Steps:
+1. `$ sudo apt-get update`
+2. `$ sudo apt-get install g++ qt5-default libqt5webkit5-dev gstreamer1.0-plugins-base gstreamer1.0-tools gstreamer1.0-x`
+3. `$ sudo apt install xvfb`
+4. `$ bundle update`
+5. Running tests
+    1. `$ rails db:environment:set RAILS_ENV=test`
+    2. `$ xvfb-run cucumber`
+
+#### Devise Steps:
+1. Register a user through the application
+2. `$ rails c`
+3. `@user = User.find(1)`
+4. `@user.confirmed_at = "2019-11-20 02:04:17"`
+5. `@user.approved = true`
+6. `@user.admin = true`
+7. `@user.save`
+
+
+
+## **Cucumber Testing**
+The following steps are required to run JavaScript dependent code with Cucumber.
+
+## Dependencies
+
+### Gems
+
+* **gem 'cucumber-rails'**
+
+* **gem 'capybara'**
+
+* **gem '[capybara-webkit](https://github.com/thoughtbot/capybara-webkit.git)'**
+
+* ~~gem ‘puma’~~  --  not required since we're using WEBrick server instead (keeping for reference)
+
+### Non-gems
+
+* **[Qt (version 4.8 or greater)](https://github.com/thoughtbot/capybara-webkit/wiki/Installing-Qt-and-compiling-capybara-webkit#debian--ubuntu)**
+
+    * `$ sudo apt-get update`
+
+    * `$ sudo apt-get install g++ qt5-default libqt5webkit5-dev gstreamer1.0-plugins-base gstreamer1.0-tools gstreamer1.0-x`
+
+* **Xvfb (X virtual frame buffer - used for headless browser usage)**
+
+    * `$ sudo apt install xvfb` (required for headless javascript testing)
+
+    * `$ bundle update` (need cucumber-rails version 2.0 - can check gem versions with ‘gem list’ command) 
+
+## Running the Tests
+
+### Commands to Run
+
+1. `$ rails db:environment:set RAILS_ENV=test`
+2. `$ xvfb-run cucumber`
+
+
+**NOTE:** Please see both the Figaro and Mailcatcher pages
+
+## Extra Documentation
+
+### Known Bugs
+
+When running the tests, usually when you’re not on master, you are going to see the following warning:
+
+**DEPRECATED: Capybara::Helpers::normalize_whitespace is deprecated, please update**
+
+
+There are two options to resolve this as:
+
+1. **Use a different version of capybara-webkit (What we are currently doing)**
+
+    1. gem ‘capybara’
+
+    2. gem '[capybara-webkit](https://github.com/thoughtbot/capybara-webkit.git)'
+
+2. **Downgrade capybara to 2.0**
+
+    1. gem "capybara", '~>2.0'
+
+    2. gem 'capybara-webkit
+
+You can find the issue thread for this bug [here](https://github.com/thoughtbot/capybara-webkit/issues/1065).
+
+## **Figaro**
+
+Simple, Heroku-friendly Rails app configuration using ENV and a single YAML filer.
+
+Github: [https://github.com/laserlemon/figaro](https://github.com/laserlemon/figaro)
+
+This will move our keys to environment variables that we will then use where our keys are needed. These environment variables are set in the application.yml that is auto generated after setting up Figaro.
+
+## Dependencies
+
+### Gems
+
+* **gem 'figaro', '~> 1.1', '>= 1.1.1'**
+
+    * `$ bundle exec figaro install`
+
+### Non-Gems
+
+* **Application.yml**
+
+    * Replace the contents of the generated application.yml with the contents found in the #important thread on Slack.
+
+**IMPORTANT NOTE:**
+
+Figaro will generate a application.yml and will add it to the .gitignore automatically. 
+**Make sure Git is never tracking this file and that it is not accidentally uploaded to the repository** - it contains all of our keys.
+
+## Syncing Configurations with Heroku
+
+### Commands to Run
+
+1. `$ heroku config:set RAILS_MASTER_KEY=<your-master-key>`
+2. `$ figaro heroku:set -e production`
+
+
+You can verify that the configurations have been set using the `heroku config` command.
+
+
+## **Devise/Mailcatcher**
+
+#### **Devise**
+
+Flexible authentication solution for Rails with Warden.
+
+Github: [https://github.com/plataformatec/devise](https://github.com/plataformatec/devise)
+
+#### **Mailcatcher**
+
+MailCatcher runs a super simple SMTP server which catches any message sent to it to display in a web interface
+
+Github: [https://github.com/sj26/mailcatcher](https://github.com/sj26/mailcatcher)
+
+Devise is the gem we are using for all of our authentication needs. One of its features we are using is Confirmable, which requires the user to confirm their email upon registration. Because we are working in a test environment, we need to use something to catch the mail which is what Mailcatcher is for.
+
+## Dependencies
+
+### Gems
+
+* **gem 'devise', '~> 4.2'**
+
+* **gem 'mailcatcher'**
+
+## Running Mailcatcher
+
+### Commands to Run
+1. `$ mailcatcher --http-port 8081 --http-ip $IP --smtp-port 1025 --smtp-ip $IP`
+2. Navigate to https://<your-cloud9-aws-url-here>:8081
+
+You can find your preview url by clicking the Preview button on your aws client, then copying the url in the popup window.
+
+
+## Killing Mailcatcher
+
+### Commands to Run
+
+1. `$ ps ax`
+2. Find the mailcatcher process ID
+3. `$ Kill -9 <mailcatcher-PID>`
+
+
+# ![image alt text](image_1.png)
+
+## Confirming Your Email
+
+After registering, there are **two **ways of confirming your email:
+
+### 1. **SQL statements**
+
+Navigate to a terminal and run the following:
+
+1. rails c
+2. @user = User.find(1)  NOTE: this is assuming you only registered one account so far
+3. @user.confirmed_at = "2019-11-20 02:04:17"
+4. @user.approved = true
+While you are here, you can do permission setups if you’d like:
+@user.admin = true
+5. @user.save
+
+
+You should then see yellow text indicating a sql command has run and updated the user.
+
+Your email should be confirmed.
+
+### 2. **Through Mailcatcher**
+
+Once you navigate to mailcatcher and have received an email you should see the following:
+
+![image alt text](image_2.png)
+
+Clicking the Link does nothing. You will have to copy the confirmation token by going to the **Source** tab.
+
+Navigate to https://<your-cloud9-aws-url-here>:8080<copied-confirmation-token-path>
+
+
+Your email should be confirmed.
+
+## Setting up Permissions
+
+Navigate to a terminal and run the following:
+
+1. rails c
+2. @user = User.find(1)  NOTE: this is assuming you only registered one account so far
+3. @user.admin = true
+4. @user.save
+
+
+You should then see yellow text indicating a SQL command has run and updated the user.
