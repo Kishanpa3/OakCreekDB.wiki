@@ -41,6 +41,7 @@ We’re so glad to have you join the team! This guide is meant to provide team s
     2. `$ xvfb-run cucumber`
 
 #### Devise Steps:
+
 1. Register a user through the application
 2. `$ rails c`
 3. `@user = User.find(1)`
@@ -55,24 +56,17 @@ The following steps are required to run JavaScript dependent code with Cucumber.
 ### Dependencies
 #### Gems
 * **gem 'cucumber-rails'**
-
 * **gem 'capybara'**
-
 * **gem 'capybara-webkit', git: 'https://github.com/thoughtbot/capybara-webkit.git'**
-
 * ~~gem ‘puma’~~  --  not required since we're using WEBrick server instead (keeping for reference)
 
 #### Non-gems
 * **[Qt (version 4.8 or greater)](https://github.com/thoughtbot/capybara-webkit/wiki/Installing-Qt-and-compiling-capybara-webkit#debian--ubuntu)**
-
     * `$ sudo apt-get update`
-
     * `$ sudo apt-get install g++ qt5-default libqt5webkit5-dev gstreamer1.0-plugins-base gstreamer1.0-tools gstreamer1.0-x`
 
 * **Xvfb (X virtual framebuffer - used for headless browser usage)**
-
     * `$ sudo apt install xvfb` (required for headless JavaScript testing)
-
     * `$ bundle update` (need cucumber-rails version 2.0 - can check gem versions with ‘gem list’ command) 
 
 ### Running the Tests
@@ -86,20 +80,16 @@ The following steps are required to run JavaScript dependent code with Cucumber.
 #### Known Bugs
 When running the tests, usually when you’re not on master, you are going to see the following warning:
 
-**DEPRECATED: Capybara::Helpers::normalize_whitespace is deprecated, please update**
+`**DEPRECATED: Capybara::Helpers::normalize_whitespace is deprecated, please update**`
 
 There are two options to resolve this as:
 
 1. **Use a different version of capybara-webkit (What we are currently doing)**
-
     1. gem ‘capybara’
-
     2. gem 'capybara-webkit', git: 'https://github.com/thoughtbot/capybara-webkit.git'
 
 2. **Downgrade capybara to 2.0**
-
     1. gem "capybara", '~>2.0'
-
     2. gem 'capybara-webkit
 
 You can find the issue thread for this bug [here](https://github.com/thoughtbot/capybara-webkit/issues/1065).
@@ -114,16 +104,14 @@ This will move our keys to environment variables that we will then use where our
 ### Dependencies
 #### Gems
 * **gem 'figaro', '~> 1.1', '>= 1.1.1'**
-
     * `$ bundle exec figaro install`
 
 #### Non-Gems
 * **Application.yml**
-
     * Replace the contents of the generated `application.yml` with the contents found in the #important thread on Slack.
 
-**IMPORTANT NOTE:**
 
+**IMPORTANT NOTE:**
 Figaro will generate a `application.yml` and will add it to the `.gitignore` automatically. 
 **Make sure Git is never tracking this file and that it is not accidentally uploaded to the repository** - it contains all of our keys.
 
@@ -150,7 +138,6 @@ Devise is the gem we are using for all of our authentication needs. One of its f
 ### Dependencies
 #### Gems
 * **gem 'devise', '~> 4.2'**
-
 * **gem 'mailcatcher'**
 
 ### Running MailCatcher
@@ -174,13 +161,13 @@ After registering, there are **two** ways of confirming your email:
 
 Navigate to a terminal and run the following:
 
-1. rails c
-2. @user = User.find(1)  NOTE: this is assuming you only registered one account so far
-3. @user.confirmed_at = "2019-11-20 02:04:17"
-4. @user.approved = true
-While you are here, you can do permission setups if you’d like:
-@user.admin = true
-5. @user.save
+1. `rails c`
+2. `@user = User.find(1)  NOTE: this is assuming you only registered one account so far`
+3. `@user.confirmed_at = "2019-11-20 02:04:17"`
+4. `@user.approved = true`
+    * While you are here, you can do permission setups if you’d like:
+    * `@user.admin = true`
+5. `@user.save`
 
 You should then see yellow text indicating a SQL command has run and updated the user.
 
