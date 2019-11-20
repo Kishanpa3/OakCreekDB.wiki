@@ -190,7 +190,7 @@ Your email should be confirmed.
 
 Once you navigate to MailCatcher and have received an email you should see the following:
 
-![image alt text](image_2.png)
+![mailcatcher-email](https://i.imgur.com/JsCfrPO.png)
 
 Clicking the link does nothing. You will have to copy the confirmation token by going to the **Source** tab.
 
