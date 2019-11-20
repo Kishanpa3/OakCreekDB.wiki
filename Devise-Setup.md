@@ -94,7 +94,7 @@ There are two options to resolve this as:
 
     1. gem ‘capybara’
 
-    2. gem '[capybara-webkit](https://github.com/thoughtbot/capybara-webkit.git)'
+    2. gem 'capybara-webkit, https://github.com/thoughtbot/capybara-webkit.git'
 
 2. **Downgrade capybara to 2.0**
 
