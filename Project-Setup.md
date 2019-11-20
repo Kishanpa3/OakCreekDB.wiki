@@ -58,7 +58,7 @@ The following steps are required to run JavaScript dependent code with Cucumber.
 
 * **gem 'capybara'**
 
-* **gem '[capybara-webkit](https://github.com/thoughtbot/capybara-webkit.git)'**
+* **gem 'capybara-webkit', git: 'https://github.com/thoughtbot/capybara-webkit.git'**
 
 * ~~gem ‘puma’~~  --  not required since we're using WEBrick server instead (keeping for reference)
 
