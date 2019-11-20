@@ -166,8 +166,7 @@ You can find your preview URL by clicking the Preview button on your AWS client,
 2. Find the mailcatcher process ID
 3. `$ Kill -9 <mailcatcher-PID>`
 
-# ![image alt text](image_1.png)
-
+![mailcatcher-process](https://i.imgur.com/j7aFTrc.png)
 ### Confirming Your Email
 After registering, there are **two** ways of confirming your email:
 
