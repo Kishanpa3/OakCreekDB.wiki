@@ -186,7 +186,7 @@ Navigate to https://\<your-cloud9-aws-url-here>:8080\<copied-confirmation-token-
 
 Your email should be confirmed.
 
-### Setting up Permissions
+### Setting Permissions
 Navigate to a terminal and run the following:
 
 1. `$ rails c`
