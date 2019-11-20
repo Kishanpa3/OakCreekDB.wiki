@@ -156,7 +156,7 @@ Devise is the gem we are using for all of our authentication needs. One of its f
 ### Running MailCatcher
 #### Commands to Run
 1. `$ mailcatcher --http-port 8081 --http-ip $IP --smtp-port 1025 --smtp-ip $IP`
-2. Navigate to https://<your-cloud9-aws-url-here>:8081
+2. Navigate to https://\<your-cloud9-aws-url-here>:8081
 
 You can find your preview URL by clicking the Preview button on your AWS client, then copying the URL in the popup window.
 
