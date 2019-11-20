@@ -2,7 +2,24 @@
 
 We’re so glad to have you join the team! This guide is meant to provide team specific information to help you get off to a great and productive start. 
 
-[[TOC]]
+## Table of Contents
+
+**[Quick Start](#quick-start)**
+
+**[Cucumber Testing](#cucumber-testing)**
+- [Dependencies](#dependencies)
+- [Running the Tests]()
+
+**[Figaro](#figaro)**
+- [Dependencies](#dependencies-1)
+- [Syncing Configurations with Heroku](#syncing-configurations-with-heroku)
+
+**[Devise/MailCatcher](#devisemailcatcher)**
+- [Dependencies](#dependencies-2)
+- [Running MailCatcher](#running-mailcatcher)
+- [Killing MailCatcher](#killing-mailcatcher)
+- [Confirming your Email](#confirming-your-email)
+- [Setting Permissions](#setting-permissions)
 
 ## **Quick Start**
 ### Run the following:
@@ -35,8 +52,8 @@ We’re so glad to have you join the team! This guide is meant to provide team s
 ## **Cucumber Testing**
 The following steps are required to run JavaScript dependent code with Cucumber.
 
-## Dependencies
-### Gems
+### Dependencies
+#### Gems
 * **gem 'cucumber-rails'**
 
 * **gem 'capybara'**
@@ -45,7 +62,7 @@ The following steps are required to run JavaScript dependent code with Cucumber.
 
 * ~~gem ‘puma’~~  --  not required since we're using WEBrick server instead (keeping for reference)
 
-### Non-gems
+#### Non-gems
 * **[Qt (version 4.8 or greater)](https://github.com/thoughtbot/capybara-webkit/wiki/Installing-Qt-and-compiling-capybara-webkit#debian--ubuntu)**
 
     * `$ sudo apt-get update`
@@ -58,15 +75,15 @@ The following steps are required to run JavaScript dependent code with Cucumber.
 
     * `$ bundle update` (need cucumber-rails version 2.0 - can check gem versions with ‘gem list’ command) 
 
-## Running the Tests
-### Commands to Run
+### Running the Tests
+#### Commands to Run
 1. `$ rails db:environment:set RAILS_ENV=test`
 2. `$ xvfb-run cucumber`
 
 **NOTE:** Please see both the Figaro and MailCatcher pages
 
-## Extra Documentation
-### Known Bugs
+### Extra Documentation
+#### Known Bugs
 When running the tests, usually when you’re not on master, you are going to see the following warning:
 
 **DEPRECATED: Capybara::Helpers::normalize_whitespace is deprecated, please update**
@@ -94,13 +111,13 @@ Github: [https://github.com/laserlemon/figaro](https://github.com/laserlemon/fig
 
 This will move our keys to environment variables that we will then use where our keys are needed. These environment variables are set in the `application.yml` that is auto generated after setting up Figaro.
 
-## Dependencies
-### Gems
+### Dependencies
+#### Gems
 * **gem 'figaro', '~> 1.1', '>= 1.1.1'**
 
     * `$ bundle exec figaro install`
 
-### Non-Gems
+#### Non-Gems
 * **Application.yml**
 
     * Replace the contents of the generated `application.yml` with the contents found in the #important thread on Slack.
@@ -110,8 +127,8 @@ This will move our keys to environment variables that we will then use where our
 Figaro will generate a `application.yml` and will add it to the `.gitignore` automatically. 
 **Make sure Git is never tracking this file and that it is not accidentally uploaded to the repository** - it contains all of our keys.
 
-## Syncing Configurations with Heroku
-### Commands to Run
+### Syncing Configurations with Heroku
+#### Commands to Run
 1. `$ heroku config:set RAILS_MASTER_KEY=<your-master-key>`
 2. `$ figaro heroku:set -e production`
 
@@ -130,31 +147,31 @@ Github: [https://github.com/sj26/mailcatcher](https://github.com/sj26/mailcatche
 
 Devise is the gem we are using for all of our authentication needs. One of its features we are using is Confirmable, which requires the user to confirm their email upon registration. Because we are working in a test environment, we need to use something to catch the mail which is what MailCatcher is for.
 
-## Dependencies
-### Gems
+### Dependencies
+#### Gems
 * **gem 'devise', '~> 4.2'**
 
 * **gem 'mailcatcher'**
 
-## Running MailCatcher
-### Commands to Run
+### Running MailCatcher
+#### Commands to Run
 1. `$ mailcatcher --http-port 8081 --http-ip $IP --smtp-port 1025 --smtp-ip $IP`
 2. Navigate to https://<your-cloud9-aws-url-here>:8081
 
 You can find your preview url by clicking the Preview button on your aws client, then copying the url in the popup window.
 
-## Killing MailCatcher
-### Commands to Run
+### Killing MailCatcher
+#### Commands to Run
 1. `$ ps ax`
 2. Find the mailcatcher process ID
 3. `$ Kill -9 <mailcatcher-PID>`
 
 # ![image alt text](image_1.png)
 
-## Confirming Your Email
-After registering, there are **two **ways of confirming your email:
+### Confirming Your Email
+After registering, there are **two** ways of confirming your email:
 
-### 1. **SQL statements**
+#### **SQL Statements**
 
 Navigate to a terminal and run the following:
 
@@ -170,7 +187,7 @@ You should then see yellow text indicating a SQL command has run and updated the
 
 Your email should be confirmed.
 
-### 2. **Through MailCatcher**
+#### ** MailCatcher**
 
 Once you navigate to MailCatcher and have received an email you should see the following:
 
@@ -182,7 +199,7 @@ Navigate to https://<your-cloud9-aws-url-here>:8080<copied-confirmation-token-pa
 
 Your email should be confirmed.
 
-## Setting up Permissions
+### Setting up Permissions
 Navigate to a terminal and run the following:
 
 1. `$ rails c`
