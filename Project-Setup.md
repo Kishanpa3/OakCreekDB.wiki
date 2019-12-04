@@ -1,4 +1,4 @@
-# Welcome to **Oak Creek DB**
+# Welcome to **OakCreekDB**
 
 We’re so glad to have you join the team! This guide is meant to provide team specific information to help you get off to a great and productive start. 
 
