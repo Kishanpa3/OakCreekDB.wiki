@@ -28,8 +28,10 @@ We’re so glad to have you join the team! This guide is meant to provide team s
 1. `$ bundle exec figaro install`
 2. Replace the contents of the generated `application.yml` with the contents found in the #important thread on Slack.
 3. If you are deploying
-    1. `$ heroku config:set RAILS_MASTER_KEY=<your-master-key>`
-    2. `$ figaro heroku:set -e production`
+    1. `$ heroku buildpacks:add heroku/nodejs`
+    2. `$ heroku buildpacks:add heroku/ruby`
+    3. `$ heroku config:set RAILS_MASTER_KEY=<your-master-key>`
+    4. `$ figaro heroku:set -e production`
 
 #### Cucumber Steps:
 1. `$ sudo apt-get update`
