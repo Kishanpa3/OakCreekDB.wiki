@@ -6,15 +6,15 @@ We’re so glad to have you join the team! This guide is meant to provide team s
 
 ### **[Quick Start](#quick-start)**
 
-### **[Cucumber Testing](#cucumber-testing)**
+### **[Cucumber Testing](#cucumber-testing-2)**
 - [Dependencies](#dependencies)
-- [Running the Tests]()
+- [Running the Tests](#running-the-tests)
 
-### **[Figaro](#figaro)**
+### **[Figaro](#figaro-2)**
 - [Dependencies](#dependencies-1)
 - [Syncing Configurations with Heroku](#syncing-configurations-with-heroku)
 
-### **[Devise/MailCatcher](#devisemailcatcher)**
+### **[Devise/MailCatcher](#devisemailcatcher-2)**
 - [Dependencies](#dependencies-2)
 - [Running MailCatcher](#running-mailcatcher)
 - [Killing MailCatcher](#killing-mailcatcher)
