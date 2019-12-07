@@ -4,7 +4,7 @@ We’re so glad to have you join the team! This guide is meant to provide team s
 
 ## Table of Contents
 
-### **[Quick Start](#quick-start)**
+### **[Quick Start](#quick-start-1)**
 
 ### **[Cucumber Testing](#cucumber-testing-1)**
 - [Dependencies](#dependencies)
