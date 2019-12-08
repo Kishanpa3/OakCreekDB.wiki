@@ -199,4 +199,4 @@ Navigate to a terminal and run the following:
 You should then see yellow text indicating a SQL command has run and updated the user.
 
 ## Additional Notes
-Make sure to change mailer default_url configurations in [test.rb](https://github.com/Kishanpa3/OakCreekDB/blob/master/config/environments/test.rb#L54) and [production.rb](https://github.com/Kishanpa3/OakCreekDB/blob/master/config/environments/production.rb#L117)
+Make sure to replace mailer default_url configurations in [test.rb](https://github.com/Kishanpa3/OakCreekDB/blob/master/config/environments/test.rb#L54) and [production.rb](https://github.com/Kishanpa3/OakCreekDB/blob/master/config/environments/production.rb#L117) with the URL to your app.
