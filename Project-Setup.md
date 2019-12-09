@@ -202,4 +202,4 @@ You should then see yellow text indicating a SQL command has run and updated the
 
 ## Additional Notes
 * Make sure to replace the `config.action_mailer.default_url_options` configurations in [test.rb](https://github.com/Kishanpa3/OakCreekDB/blob/master/config/environments/test.rb#L54) and [production.rb](https://github.com/Kishanpa3/OakCreekDB/blob/master/config/environments/production.rb#L117) with the URL to your app.
-* A template of our `application.yml` can be found here(https://github.com/Kishanpa3/OakCreekDB/blob/master/example_application.yml)
+* A template of our `application.yml` can be found [here](https://github.com/Kishanpa3/OakCreekDB/blob/master/example_application.yml)
