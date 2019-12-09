@@ -99,9 +99,7 @@ There are two options to resolve this as:
 You can find the issue thread for this bug [here](https://github.com/thoughtbot/capybara-webkit/issues/1065).
 
 ## **Figaro**
-Simple, Heroku-friendly Rails app configuration using ENV and a single YAML filer.
-
-Github: [https://github.com/laserlemon/figaro](https://github.com/laserlemon/figaro)
+[Figaro](https://github.com/laserlemon/figaro) is a simple, Heroku-friendly Rails app configuration using ENV and a single YAML filer.
 
 This will move our keys to environment variables that we will then use where our keys are needed. These environment variables are set in the `application.yml` that is auto generated after setting up Figaro.
 
@@ -128,14 +126,10 @@ You can verify that the configurations have been set using the `heroku config` c
 
 ## **Devise/MailCatcher**
 #### **Devise**
-Flexible authentication solution for Rails with Warden.
-
-Github: [https://github.com/plataformatec/devise](https://github.com/plataformatec/devise)
+[Devise](https://github.com/plataformatec/devise) is a flexible authentication solution for Rails with Warden.
 
 #### **MailCatcher**
-MailCatcher runs a super simple SMTP server which catches any message sent to it to display in a web interface
-
-Github: [https://github.com/sj26/mailcatcher](https://github.com/sj26/mailcatcher)
+[MailCatcher](https://github.com/sj26/mailcatcher) runs a super simple SMTP server which catches any message sent to it to display in a web interface
 
 Devise is the gem we are using for all of our authentication needs. One of its features we are using is Confirmable, which requires the user to confirm their email upon registration. Because we are working in a test environment, we need to use something to catch the mail which is what MailCatcher is for.
 
