@@ -13,7 +13,7 @@ After saving the file, the encrypted version will be saved to `config/credential
 
 [Source](https://www.engineyard.com/blog/rails-encrypted-credentials-on-rails-5.2)
 
-## Credentials Contents
+## Credentials Setup
 Paste in the following to the unencrypted version of your credentials:
 
 ```
