@@ -23,12 +23,6 @@ Paste in the following to the unencrypted version of your credentials:
 
 # Used as the base secret for all MessageVerifiers in Rails, including the one protecting cookies.
 
-# aws:
-#   access_key_id: 123
-#   secret_access_key: 345
-
-# Used as the base secret for all MessageVerifiers in Rails, including the one protecting cookies.
-
 development:
 	secret_key_base: <%= ENV["SECRET_KEY_DEV"] %>
 
