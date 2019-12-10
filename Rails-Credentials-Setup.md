@@ -9,7 +9,7 @@ The encrypted credentials are saved on `config/credentials.yml.enc`. Don't edit 
 
 Your text editor will open an unencrypted version of your credentials. If you don't have EDITOR set, you can run `EDITOR=vi bin/rails credentials:edit` or use your favorite text editor.
 
-After saving the file, the encrypted version will be saved to config/credentials.yml.enc.
+After saving the file, the encrypted version will be saved to `config/credentials.yml.enc`.
 
 [Source](https://www.engineyard.com/blog/rails-encrypted-credentials-on-rails-5.2)
 
