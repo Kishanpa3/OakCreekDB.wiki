@@ -197,4 +197,4 @@ You should then see yellow text indicating a SQL command has run and updated the
 ## Additional Notes
 * Make sure to replace the `config.action_mailer.default_url_options` configurations in [test.rb](https://github.com/Kishanpa3/OakCreekDB/blob/master/config/environments/test.rb#L54) and [production.rb](https://github.com/Kishanpa3/OakCreekDB/blob/master/config/environments/production.rb#L117) with the URL to your app.
 * A template of our `application.yml` can be found [here](https://github.com/Kishanpa3/OakCreekDB/blob/master/example_application.yml).
-* You should set up separate recurring tasks (using [Heroku Scheduler](https://devcenter.heroku.com/articles/scheduler)) that will automatically delete old cached files and inactive unconfirmed users. 
+* You should set up [Heroku Scheduler](https://devcenter.heroku.com/articles/scheduler) to run separate recurring tasks that will automatically delete old cached files and inactive unconfirmed users. 
