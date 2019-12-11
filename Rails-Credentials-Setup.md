@@ -1,7 +1,7 @@
 ## Rails Encrypted Credentials
 To use encrypted credentials, you need a key. Without this encryption key, you won't be able to decrypt your credentials. It's safe to commit the encrypted file to your repository but you should never commit the encryption key.
 
-The key, located on `config/master.key` is created when you run rails new. It's also added to `.gitignore` so it doesn't get committed to your repository.
+The key, located on `config/master.key` is created when you run `rails new`. It's also added to `.gitignore` so it doesn't get committed to your repository.
 
 The encrypted credentials are saved on `config/credentials.yml.enc`. Don't edit the file directly. To add credentials, run
 
