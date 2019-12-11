@@ -109,7 +109,7 @@ This will move our keys to environment variables that we will then use where our
     * `$ bundle exec figaro install`
 
 #### Non-Gems
-* **Application.yml**
+* **config/application.yml**
     * Replace the contents of the generated `application.yml` with the contents found in the #important thread on Slack.
 
 
@@ -197,4 +197,6 @@ You should then see yellow text indicating a SQL command has run and updated the
 ## Additional Notes
 * Make sure to replace the `config.action_mailer.default_url_options` configurations in [test.rb](https://github.com/Kishanpa3/OakCreekDB/blob/master/config/environments/test.rb#L54) and [production.rb](https://github.com/Kishanpa3/OakCreekDB/blob/master/config/environments/production.rb#L117) with the URL to your app.
 * A template of our `application.yml` can be found [here](https://github.com/Kishanpa3/OakCreekDB/blob/master/example_application.yml).
-* You should set up [Heroku Scheduler](https://devcenter.heroku.com/articles/scheduler) to run separate recurring tasks that will automatically delete old cached files and inactive unconfirmed users. 
+* You should set up [Heroku Scheduler](https://devcenter.heroku.com/articles/scheduler) to run separate recurring tasks that will automatically delete old cached files and inactive unconfirmed users.
+
+[Source](https://docs.google.com/document/d/1Hyi1fmxhFoPGUFPSGnXc4C31GcHQyMyPjfh5wOK9MbA/edit?usp=sharing)
