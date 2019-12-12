@@ -160,8 +160,8 @@ After registering, there are **two** ways of confirming your email:
 Navigate to a terminal and run the following:
 
 1. `rails c`
-2. `@user = User.find(1)`
-NOTE: this is assuming you only registered one account so far
+2. `@user = User.find(1)`  
+NOTE: this is assuming you have only registered one account so far
 3. `@user.confirmed_at = "2019-11-20 02:04:17"`
 4. `@user.approved = true`
     * While you are here, you can do permission setups if you’d like:
@@ -189,8 +189,8 @@ Your email should be confirmed.
 Navigate to a terminal and run the following:
 
 1. `$ rails c`
-2. `@user = User.find(1)`
-NOTE: this is assuming you only registered one account so far
+2. `@user = User.find(1)`  
+NOTE: this is assuming you have only registered one account so far
 3. `@user.admin = true`
 4. `@user.save`
 
