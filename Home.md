@@ -5,3 +5,5 @@ Welcome to the OakCreekDB wiki!
 * [[Rails Credentials Setup]]
 
 See [this walkthrough](https://docs.google.com/document/d/1NtMVB7QYb16gPgxncfZlNLofMsClOoVt95lAuFK0JEo/edit?usp=sharing) for deploying our project from scratch.
+
+Check out our [Trello board](https://trello.com/b/AlsJbePS/oakcreekdb) to see how we managed the project.
